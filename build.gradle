@@ -54,7 +54,7 @@ dependencies {
     compileOnly "org.slf4j:slf4j-api"
 
     // libs included in the final jar
-    implementation 'com.meilisearch.sdk:meilisearch-java:0.22.1'
+    implementation 'com.meilisearch.sdk:meilisearch-java:0.22.2'
 }
 
 
@@ -96,7 +96,7 @@ dependencies {
     testImplementation "org.hamcrest:hamcrest-library"
 
     // sanity checks
-    testImplementation "io.kestra.plugin:plugin-docker:1.10.0"
+    testImplementation "io.kestra.plugin:plugin-docker:1.10.1"
 }
 
 /**********************************************************************************************************************\
